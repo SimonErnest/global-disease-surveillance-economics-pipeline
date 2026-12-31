@@ -49,7 +49,13 @@ flowchart LR
 
 ## 📸 Dashboard Preview
 
-> *Delete this line and drag-and-drop your Databricks AI/BI Dashboard screenshot right here!*
+<img width="1215" height="803" alt="P061" src="https://github.com/user-attachments/assets/419bc594-4239-4f57-ba68-0f1ed68d7507" />
+<img width="1213" height="441" alt="P062" src="https://github.com/user-attachments/assets/fb1a908a-707b-4517-9f73-1dc5ad8366fc" />
+<img width="1218" height="688" alt="P063" src="https://github.com/user-attachments/assets/6855e6fb-2651-4d83-baf0-f233a0248772" />
+<img width="1222" height="580" alt="P064" src="https://github.com/user-attachments/assets/06e65452-b841-4f61-8dca-a78ed2aaec8a" />
+<img width="1223" height="575" alt="P065" src="https://github.com/user-attachments/assets/64ff9398-8733-49d5-a38a-5239f9a10bc4" />
+<img width="1202" height="493" alt="P066" src="https://github.com/user-attachments/assets/f730b381-99ad-4ea4-b914-b8e1937a8969" />
+
 
 ---
 
@@ -57,4 +63,8 @@ flowchart LR
 
 To support natural-language epidemiological and financial Q&A without metric drift, the **Global Health Surveillance and Response Genie** is connected directly to **`workspace.health_gold.global_health_kpi_metrics`**, **`workspace.health_gold.gold_funding_asset_sankey`**, and **`workspace.health_gold.gold_country_disease_scatter`**. Analysts and public health officials can query continental fleet deployments, airlift expenditures, and disease fatality rates in plain English.
 
-> *Delete this line and drag-and-drop your Databricks Genie screenshot right here!*
+<img width="983" height="745" alt="GP061" src="https://github.com/user-attachments/assets/2876379b-e679-4beb-9c12-ff8aea074828" />
+<img width="1003" height="777" alt="GP062" src="https://github.com/user-attachments/assets/52b0528a-49a4-409c-a457-831a1bfe046e" />
+<img width="982" height="490" alt="GP063" src="https://github.com/user-attachments/assets/cf50c30e-a6ef-47c1-9f3c-b238e2ace7fe" />
+<img width="998" height="589" alt="GP064" src="https://github.com/user-attachments/assets/c974a980-99c3-4c5d-ad23-4ac7e6547481" />
+
